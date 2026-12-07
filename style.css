@@ -30,3 +30,8 @@
 
 .hero>.portrait{width:min(100%,273px);height:auto;justify-self:center;border-radius:12px}
 @media(max-width:760px){.hero>.portrait{width:min(64vw,224px);justify-self:start}}
+
+.fyp-gallery{display:grid;grid-template-columns:minmax(0,2880fr) minmax(0,1670fr);align-items:start;gap:clamp(1rem,3vw,3rem);max-width:66rem;margin:2rem auto 0}
+.fyp-gallery .roster-preview{margin:0;min-width:0}
+.fyp-gallery img{display:block;width:100%;height:auto}
+@media(max-width:640px){.fyp-gallery{grid-template-columns:minmax(0,1fr);gap:1.5rem}.fyp-gallery figure:nth-child(2){width:min(100%,22rem);justify-self:center}}
